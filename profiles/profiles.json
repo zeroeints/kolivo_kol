@@ -1,0 +1,62 @@
+[
+  {
+    "username": "@coffee.bali",
+    "followers": 12034,
+    "avg_likes": 350,
+    "avg_comments": 20,
+    "topics": [
+      "coffee",
+      "bali",
+      "cafe"
+    ],
+    "platform": "instagram"
+  },
+  {
+    "username": "@jakarta.foodies",
+    "followers": 54000,
+    "avg_likes": 2100,
+    "avg_comments": 150,
+    "topics": [
+      "food",
+      "jakarta",
+      "restaurant"
+    ],
+    "platform": "instagram"
+  },
+  {
+    "username": "@bali.traveller",
+    "followers": 88000,
+    "avg_likes": 4200,
+    "avg_comments": 310,
+    "topics": [
+      "travel",
+      "bali",
+      "beach"
+    ],
+    "platform": "instagram"
+  },
+  {
+    "username": "@kopikenangan.weekend",
+    "followers": 16000,
+    "avg_likes": 600,
+    "avg_comments": 45,
+    "topics": [
+      "coffee",
+      "weekend",
+      "lifestyle"
+    ],
+    "platform": "instagram"
+  },
+  {
+    "username": "@budget.cafe.hunter",
+    "followers": 7800,
+    "avg_likes": 180,
+    "avg_comments": 12,
+    "topics": [
+      "cafe",
+      "review",
+      "budget"
+    ],
+    "platform": "instagram"
+  }
+]
